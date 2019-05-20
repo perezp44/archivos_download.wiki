@@ -18,6 +18,13 @@ Si necesitas ayuda/inspiración, mucha gente twitea su trabajo bajo el hastag [#
 - https://twitter.com/geokaramanis/status/1128391346597847040  
 - https://twitter.com/oranwutan/status/1128643059116322817/photo/1     
 
+Generalmente [David Robinson](http://varianceexplained.org/) hace un screencast en: https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ   
+
+
+Además, en Kaggle ya hubo una competición con estos datos:https://www.kaggle.com/nobelfoundation/nobel-laureates   
+Aqui tienes dos ejemplos:
+- https://nbviewer.jupyter.org/github/shantel-martinez/shantel-martinez.github.io/blob/master/Rmd%20Protocols/TidyTuesdayWk20.html   
+- https://dataknut.github.io/tidytuesday/2019-05-14.html   
 
 
 
