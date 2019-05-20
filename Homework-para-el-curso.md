@@ -1,6 +1,6 @@
 ## Homework
 
-Para afianzar los conocimientos impartidos en el curso puede estar bien itilizar los datos sobre premios Nobel del proyecto [TidyTuesday](https://github.com/rfordatascience/tidytuesday).
+Para afianzar los conocimientos impartidos en el curso puede estar bien utilizar los datos sobre premios Nobel del proyecto [TidyTuesday](https://github.com/rfordatascience/tidytuesday).
 
 - Los datos están [aquí](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-05-14)
 
@@ -23,7 +23,10 @@ Generalmente [David Robinson](http://varianceexplained.org/) hace un screencast 
 
 Además, en Kaggle ya hubo una competición con estos datos: https://www.kaggle.com/nobelfoundation/nobel-laureates   .Aqui tienes dos ejemplos:
 - https://nbviewer.jupyter.org/github/shantel-martinez/shantel-martinez.github.io/blob/master/Rmd%20Protocols/TidyTuesdayWk20.html   
-- https://dataknut.github.io/tidytuesday/2019-05-14.html   
+- https://dataknut.github.io/tidytuesday/2019-05-14.html 
+
+
+Pero si os habeis dado cuenta los datos van hasta 2016. ¿Cómo buscamos los datos de los Nobel de 2017 y 2018? **Wikidata is the answer**  
 
 
 
