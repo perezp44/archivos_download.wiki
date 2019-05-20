@@ -26,7 +26,7 @@ Además, en Kaggle ya hubo una competición con estos datos: https://www.kaggle.
 - https://dataknut.github.io/tidytuesday/2019-05-14.html 
 
 
-Pero si os habeis dado cuenta los datos van hasta 2016. ¿Cómo buscamos los datos de los Nobel de 2017 y 2018? **Wikidata is the answer**  
+Pero si os habeis dado cuenta los datos van hasta 2016. ¿Cómo buscamos los datos de los Nobel de 2017 y 2018? **[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) is the answer** . Concretamente [aqui] esta la respuesta. Mañana hago la querir.
 
 
 
