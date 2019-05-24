@@ -18,7 +18,7 @@ Si necesitas ayuda/inspiración, mucha gente twitea su trabajo bajo el hastag [#
 - https://twitter.com/geokaramanis/status/1128391346597847040  
 - https://twitter.com/oranwutan/status/1128643059116322817/photo/1     
 
-Generalmente [David Robinson](http://varianceexplained.org/) hace un screencast en: https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ   
+Generalmente [David Robinson](http://varianceexplained.org/) hace un screencast. [Aquí](https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ) está su canal de youtube. El screencast sobre los premios Nobel está [aquí](https://www.youtube.com/watch?v=yWSpLfmES7w).
 
 
 Además, en Kaggle ya hubo una competición con estos datos: https://www.kaggle.com/nobelfoundation/nobel-laureates   .Aqui tienes dos ejemplos:
