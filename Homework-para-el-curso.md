@@ -23,7 +23,7 @@ Si necesitas ayuda/inspiración, mucha gente twitea su trabajo bajo el hastag [#
 Generalmente [David Robinson](http://varianceexplained.org/) hace un screencast. [Aquí](https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ) está su canal de youtube. El screencast sobre los premios Nobel está [aquí](https://www.youtube.com/watch?v=yWSpLfmES7w).
 
 
-Además, en Kaggle ya hubo una competición con estos datos: https://www.kaggle.com/nobelfoundation/nobel-laureates   .Aqui tienes dos ejemplos:
+Además, en Kaggle ya hubo una competición con estos datos: https://www.kaggle.com/nobelfoundation/nobel-laureates   . Hay 30 kernels o trabajos entregados, algunos hechos en R, otros en phyton. Aqui puedes verlos: https://www.kaggle.com/nobelfoundation/nobel-laureates/kernels
 - https://nbviewer.jupyter.org/github/shantel-martinez/shantel-martinez.github.io/blob/master/Rmd%20Protocols/TidyTuesdayWk20.html   
 - https://dataknut.github.io/tidytuesday/2019-05-14.html 
 
