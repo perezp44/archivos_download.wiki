@@ -16,7 +16,9 @@ Si necesitas ayuda/inspiración, mucha gente twitea su trabajo bajo el hastag [#
 - https://twitter.com/IamMRWani/status/1128190807620481024  
 - https://twitter.com/dataknut/status/1128164352308072449  
 - https://twitter.com/geokaramanis/status/1128391346597847040  
-- https://twitter.com/oranwutan/status/1128643059116322817/photo/1     
+- https://twitter.com/oranwutan/status/1128643059116322817/photo/1   
+- https://twitter.com/srini_meen/status/1129571132582060033/photo/1
+  
 
 Generalmente [David Robinson](http://varianceexplained.org/) hace un screencast. [Aquí](https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ) está su canal de youtube. El screencast sobre los premios Nobel está [aquí](https://www.youtube.com/watch?v=yWSpLfmES7w).
 
